@@ -1,4 +1,4 @@
-# Integration and system tests criteria
+# Test type criteria
 
 ## Integration
 
@@ -9,3 +9,7 @@
 
 - System tests utilize multiple systems
 - System tests utilize external resources
+
+# Test hierarchy
+
+![Test Hierarchy](img/test_hierarchy.png)
